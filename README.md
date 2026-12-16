@@ -1,6 +1,5 @@
 Fiquei 3 anos usando meu pc com essa placa zsus x99 8d3 
 
-<img width="316" height="632" alt="image" src="https://github.com/user-attachments/assets/66585b35-559e-465c-ac92-7cf30a8d8921" />
 
 <img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/fefb2840-48b4-4332-9545-2f8748a7bac4" />
 
