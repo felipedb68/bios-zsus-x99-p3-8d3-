@@ -5,7 +5,7 @@ Fiquei 3 anos usando meu pc com essa placa zsus x99 8d3
 
 E so agora conseguir fazer a bios da x99 p4 funcionar nessa placa 
 
-No arquivo vai a bios original da placa caso de algum problema 
+vai junto o arquivo de bios original da placa caso de algum problema 
 
 OBS: lembrando que caso de problema vai ser preciso um gravador ch341a
 
